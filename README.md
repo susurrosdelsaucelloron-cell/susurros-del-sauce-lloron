@@ -41,13 +41,14 @@ Cuando se conecte Supabase, las imágenes obtenidas de Storage pueden renderizar
 
 La carpeta ya contiene `admin.html`, una página protegida para iniciar sesión, subir imágenes, asignarlas a un servicio, ordenar, ocultar, mostrar y eliminar contenido.
 
+Estado actual: la URL del proyecto y la clave publicable están conectadas y validadas. El esquema todavía debe instalarse ejecutando `supabase-setup.sql`; hasta entonces la página pública conservará los espacios de “Próximamente” y el panel no podrá guardar imágenes.
+
 1. Crea un proyecto en Supabase.
 2. Abre **SQL Editor** y ejecuta todo el archivo `supabase-setup.sql`.
 3. En **Authentication > Users**, crea el usuario que administrará la página.
 4. Copia su UUID o edita la consulta comentada al final de `supabase-setup.sql` con su correo y ejecútala para añadirlo a `admin_users`.
-5. En **Project Settings > API**, copia la URL del proyecto y la clave publicable.
-6. Reemplaza los dos valores de ejemplo en `supabase-config.js`.
-7. Publica nuevamente la carpeta en Netlify y entra a `/admin.html`.
+5. La URL y la clave publicable del proyecto ya están configuradas en `supabase-config.js`.
+6. Publica nuevamente la carpeta en Netlify y entra directamente a `/admin.html`.
 
 Seguridad:
 
@@ -56,6 +57,7 @@ Seguridad:
 - Las políticas RLS incluidas permiten lectura pública únicamente de imágenes activas.
 - Las escrituras en la tabla y en Storage requieren sesión y pertenencia a `admin_users`.
 - El bucket `service-images` acepta JPG, PNG, WebP o GIF de hasta 6 MB.
+- La página pública no muestra enlaces ni referencias al panel administrativo.
 
 ## Archivos principales
 

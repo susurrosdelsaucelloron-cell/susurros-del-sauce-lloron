@@ -1,7 +1,7 @@
-// Copia los valores de Project Settings > API en tu proyecto de Supabase.
+// URL raíz del proyecto. No añadas /rest/v1/; el cliente genera las rutas necesarias.
 // La clave publicable se puede usar en el navegador cuando las políticas RLS están activas.
-export const SUPABASE_URL = "TU_SUPABASE_URL";
-export const SUPABASE_PUBLISHABLE_KEY = "TU_SUPABASE_PUBLISHABLE_KEY";
+export const SUPABASE_URL = "https://ivpgxdfluhdbexxxkmcz.supabase.co";
+export const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_skE54NCIele1NxYBV1Nhnw_WWpfrI65";
 
 export const isSupabaseConfigured =
   SUPABASE_URL.startsWith("https://") &&

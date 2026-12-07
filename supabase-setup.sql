@@ -56,9 +56,10 @@ grant select on table public.service_images to anon;
 grant select, insert, update, delete on table public.service_images to authenticated;
 
 drop policy if exists "Publico lee imagenes activas" on public.service_images;
-create policy "Publico lee imagenes activas"
+drop policy if exists "Visitantes leen imagenes activas" on public.service_images;
+create policy "Visitantes leen imagenes activas"
 on public.service_images for select
-to anon
+to anon, authenticated
 using (active = true);
 
 drop policy if exists "Administradores leen todas las imagenes" on public.service_images;
@@ -128,3 +129,18 @@ using (bucket_id = 'service-images' and (select public.is_admin()));
 -- insert into public.admin_users (user_id)
 -- select id from auth.users where email = 'TU_CORREO@EJEMPLO.COM'
 -- on conflict (user_id) do nothing;
+
+-- PARA AUTORIZAR OTRO USUARIO ADMINISTRADOR:
+-- insert into public.admin_users (user_id)
+-- select id from auth.users where email = 'OTRO_CORREO@EJEMPLO.COM'
+-- on conflict (user_id) do nothing;
+
+-- PARA RETIRAR EL ACCESO DE UN USUARIO:
+-- delete from public.admin_users
+-- where user_id = (select id from auth.users where email = 'CORREO@EJEMPLO.COM');
+
+-- PARA REVISAR LOS USUARIOS AUTORIZADOS DESDE SQL EDITOR:
+-- select u.email, a.created_at
+-- from public.admin_users a
+-- join auth.users u on u.id = a.user_id
+-- order by a.created_at;
