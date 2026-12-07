@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#120b08" />
+    <title>Administración · Susurros del Sauce Llorón</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="admin.css" />
+    <script type="module" src="admin.js"></script>
+  </head>
+
+  <body class="admin-body">
+    <header class="admin-header">
+      <a class="admin-brand" href="index.html">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 4v40M12 16c5 1 9 5 12 10M36 16c-5 1-9 5-12 10M8 23c7 0 12 4 16 10M40 23c-7 0-12 4-16 10" />
+          <circle cx="24" cy="8" r="3" />
+        </svg>
+        <span>Susurros <small>Administración</small></span>
+      </a>
+      <a class="pill-button pill-button--glass" href="index.html">Ver página</a>
+    </header>
+
+    <main class="admin-main">
+      <aside class="setup-notice" id="setup-notice" hidden>
+        <strong>Falta conectar Supabase.</strong>
+        <p>Completa <code>supabase-config.js</code> y ejecuta <code>supabase-setup.sql</code> en tu proyecto.</p>
+      </aside>
+
+      <section class="login-view" id="login-view" aria-labelledby="login-title">
+        <div class="login-card">
+          <p class="admin-eyebrow">Acceso protegido</p>
+          <h1 id="login-title">Gestiona el contenido visual</h1>
+          <p class="login-card__intro">Inicia sesión con una cuenta autorizada para publicar imágenes en los apartados de servicios.</p>
+
+          <form class="admin-form" id="login-form">
+            <label>
+              Correo electrónico
+              <input id="login-email" name="email" type="email" autocomplete="email" required placeholder="tu@correo.com" />
+            </label>
+            <label>
+              Contraseña
+              <input id="login-password" name="password" type="password" autocomplete="current-password" required minlength="6" placeholder="••••••••" />
+            </label>
+            <button class="pill-button pill-button--gold" id="login-submit" type="submit">Iniciar sesión</button>
+            <p class="form-status" id="login-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="dashboard" id="dashboard" hidden aria-labelledby="dashboard-title">
+        <div class="dashboard__heading">
+          <div>
+            <p class="admin-eyebrow">Panel de contenido</p>
+            <h1 id="dashboard-title">Imágenes de los servicios</h1>
+            <p>Sesión iniciada como <strong id="admin-email"></strong></p>
+          </div>
+          <button class="pill-button pill-button--glass" id="logout-button" type="button">Cerrar sesión</button>
+        </div>
+
+        <div class="dashboard__grid">
+          <article class="admin-card upload-card">
+            <p class="admin-card__kicker">Nueva publicación</p>
+            <h2>Añadir una imagen</h2>
+
+            <form class="admin-form" id="upload-form">
+              <fieldset class="service-radios">
+                <legend>Servicio</legend>
+                <label><input type="radio" name="service" value="tarot" checked /><span>Tarot</span></label>
+                <label><input type="radio" name="service" value="henna" /><span>Henna</span></label>
+                <label><input type="radio" name="service" value="bisuteria" /><span>Bisutería</span></label>
+                <label><input type="radio" name="service" value="esotericos" /><span>Esotéricos</span></label>
+              </fieldset>
+
+              <label>
+                Título
+                <input id="image-title" name="title" type="text" maxlength="80" required placeholder="Ej. Tirada de tres cartas" />
+              </label>
+
+              <label>
+                Texto alternativo
+                <input id="image-alt" name="altText" type="text" maxlength="160" required placeholder="Describe brevemente lo que aparece" />
+              </label>
+
+              <label>
+                Orden de aparición
+                <input id="image-order" name="sortOrder" type="number" min="0" max="999" value="0" />
+              </label>
+
+              <label class="file-picker" for="image-file">
+                <span class="file-picker__icon" aria-hidden="true">✦</span>
+                <strong id="file-picker-title">Elegir una imagen</strong>
+                <small>JPG, PNG, WebP o GIF · máximo 6 MB</small>
+                <input id="image-file" name="image" type="file" accept="image/jpeg,image/png,image/webp,image/gif" required />
+                <img id="image-preview" alt="Vista previa de la imagen seleccionada" hidden />
+              </label>
+
+              <label class="switch-row">
+                <input id="image-active" name="active" type="checkbox" checked />
+                <span>Mostrar en la página pública</span>
+              </label>
+
+              <button class="pill-button pill-button--gold" id="upload-submit" type="submit">Publicar imagen</button>
+              <p class="form-status" id="upload-status" role="status" aria-live="polite"></p>
+            </form>
+          </article>
+
+          <article class="admin-card content-card">
+            <div class="content-card__heading">
+              <div>
+                <p class="admin-card__kicker">Contenido publicado</p>
+                <h2>Imágenes guardadas</h2>
+              </div>
+              <button class="pill-button pill-button--outline" id="refresh-button" type="button">Actualizar</button>
+            </div>
+            <div class="content-list" id="content-list" aria-live="polite">
+              <p class="empty-state">Todavía no hay imágenes publicadas.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

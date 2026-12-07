@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Susurros del Sauce Llorón: lecturas de tarot, tatuajes con henna, bisutería y productos esotéricos. Consulta y reserva por WhatsApp."
+    />
+    <meta name="theme-color" content="#1d120d" />
+    <meta property="og:title" content="Susurros del Sauce Llorón" />
+    <meta
+      property="og:description"
+      content="Tarot, henna, bisutería y productos esotéricos. Consulta por WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/hero-sauce.jpg" />
+    <title>Susurros del Sauce Llorón</title>
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/hero-sauce.jpg" as="image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+    <script type="module" src="gallery.js"></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header" id="inicio">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 4v40M12 16c5 1 9 5 12 10M36 16c-5 1-9 5-12 10M8 23c7 0 12 4 16 10M40 23c-7 0-12 4-16 10" />
+          <circle cx="24" cy="8" r="3" />
+        </svg>
+        <span>Susurros <small>del Sauce Llorón</small></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#miradas">Miradas</a>
+        <a href="#esencia">Nuestra esencia</a>
+        <a class="nav-contact" href="#contacto">Contactar</a>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__content reveal">
+          <p class="eyebrow"><span>✦</span> Un encuentro con tu intuición <span>✦</span></p>
+          <h1 id="hero-title">
+            <span>Susurros</span>
+            <small>del</small>
+            <span>Sauce Llorón</span>
+          </h1>
+          <p class="hero__intro">
+            Tarot, arte y objetos con intención para acompañar tus preguntas,
+            expresar tu esencia y conectar con lo simbólico.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--dark" href="#contacto">Consultar por WhatsApp</a>
+            <a class="text-link" href="#servicios">Conocer los servicios</a>
+          </div>
+        </div>
+
+        <div class="hero__seal" aria-hidden="true">
+          <span>☾</span>
+          <span class="hero__seal-star">✦</span>
+          <span>☽</span>
+        </div>
+      </section>
+
+      <section class="services section-dark" id="servicios" aria-labelledby="services-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow eyebrow--gold">Lo que encontrarás</p>
+          <h2 id="services-title">Cuatro formas de acercarte a tu mundo interior</h2>
+          <p>
+            Elige el servicio que buscas y continúa la conversación directamente por WhatsApp.
+          </p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64">
+                <path d="M19 10h27v40H19z" />
+                <path d="M25 4h27v40M24 30c6-3 11-8 13-15 2 7 7 12 13 15-6 3-11 8-13 15-2-7-7-12-13-15Z" />
+                <circle cx="37" cy="30" r="3" />
+              </svg>
+            </div>
+            <p class="service-card__number">01 · Intuición</p>
+            <h3>Lecturas de Tarot</h3>
+            <p>
+              Un espacio de lectura simbólica para mirar tus preguntas desde otra perspectiva.
+            </p>
+            <button class="service-choice" type="button" data-service="Lecturas de Tarot" data-panel="tarot">
+              Descubrir el servicio
+            </button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64">
+                <path d="M13 44c12-2 18-10 19-24 1 14 7 22 19 24M21 47c5-7 6-15 3-24M43 47c-5-7-6-15-3-24" />
+                <circle cx="32" cy="17" r="4" />
+                <path d="M17 50h30" />
+              </svg>
+            </div>
+            <p class="service-card__number">02 · Expresión</p>
+            <h3>Tatuajes con Henna</h3>
+            <p>
+              Diseños temporales que convierten la piel en un lienzo de detalles y significado.
+            </p>
+            <button class="service-choice" type="button" data-service="Tatuajes con Henna" data-panel="henna">
+              Descubrir el servicio
+            </button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64">
+                <path d="M11 23c3 19 10 29 21 29s18-10 21-29" />
+                <circle cx="11" cy="20" r="4" />
+                <circle cx="53" cy="20" r="4" />
+                <path d="m32 38 6 7-6 8-6-8 6-7Z" />
+              </svg>
+            </div>
+            <p class="service-card__number">03 · Amuleto</p>
+            <h3>Bisutería</h3>
+            <p>
+              Piezas para acompañarte, regalar o sumar un detalle especial a tu estilo cotidiano.
+            </p>
+            <button class="service-choice" type="button" data-service="Bisutería" data-panel="bisuteria">
+              Descubrir el servicio
+            </button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 64 64">
+                <path d="m32 7 11 15-5 28H26l-5-28L32 7Z" />
+                <path d="M21 22h22M26 50l6 7 6-7" />
+                <circle cx="32" cy="29" r="4" />
+              </svg>
+            </div>
+            <p class="service-card__number">04 · Ritual</p>
+            <h3>Productos Esotéricos</h3>
+            <p>
+              Objetos y elementos elegidos para tus prácticas, espacios y momentos de intención.
+            </p>
+            <button class="service-choice" type="button" data-service="Productos Esotéricos" data-panel="esotericos">
+              Descubrir el servicio
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section class="showcase" id="miradas" aria-labelledby="showcase-title">
+        <div class="showcase__heading reveal">
+          <div>
+            <p class="eyebrow">Una mirada más cercana</p>
+            <h2 id="showcase-title">Explora cada servicio</h2>
+          </div>
+          <p>
+            Este espacio reunirá imágenes y detalles de cada propuesta para que puedas conocerlas
+            antes de escribirnos.
+          </p>
+        </div>
+
+        <div class="gallery-tabs reveal" role="tablist" aria-label="Servicios disponibles">
+          <button class="gallery-tab is-active" id="tab-tarot" type="button" role="tab" aria-selected="true" aria-controls="panel-tarot" data-panel="tarot">
+            Tarot
+          </button>
+          <button class="gallery-tab" id="tab-henna" type="button" role="tab" aria-selected="false" aria-controls="panel-henna" data-panel="henna" tabindex="-1">
+            Henna
+          </button>
+          <button class="gallery-tab" id="tab-bisuteria" type="button" role="tab" aria-selected="false" aria-controls="panel-bisuteria" data-panel="bisuteria" tabindex="-1">
+            Bisutería
+          </button>
+          <button class="gallery-tab" id="tab-esotericos" type="button" role="tab" aria-selected="false" aria-controls="panel-esotericos" data-panel="esotericos" tabindex="-1">
+            Productos esotéricos
+          </button>
+        </div>
+
+        <div class="showcase__panels reveal">
+          <article class="gallery-panel is-active" id="panel-tarot" role="tabpanel" aria-labelledby="tab-tarot" data-gallery-panel="tarot">
+            <div class="gallery-panel__copy">
+              <p class="gallery-panel__kicker">Lecturas de Tarot</p>
+              <h3>Símbolos que abren nuevas perspectivas</h3>
+              <p>Aquí compartiremos imágenes de cartas, tiradas y detalles relacionados con las lecturas.</p>
+              <button class="gallery-consult" type="button" data-service="Lecturas de Tarot">Consultar por WhatsApp</button>
+            </div>
+            <div class="gallery-grid" data-supabase-gallery="tarot" aria-label="Imágenes de Lecturas de Tarot">
+              <div class="gallery-slot gallery-slot--large"><span aria-hidden="true">✦</span><small>Próximamente</small></div>
+              <div class="gallery-slot"><span aria-hidden="true">☾</span><small>Próximamente</small></div>
+              <div class="gallery-slot"><span aria-hidden="true">✧</span><small>Próximamente</small></div>
+            </div>
+          </article>
+
+          <article class="gallery-panel" id="panel-henna" role="tabpanel" aria-labelledby="tab-henna" data-gallery-panel="henna" hidden>
+            <div class="gallery-panel__copy">
+              <p class="gallery-panel__kicker">Tatuajes con Henna</p>
+              <h3>Diseños temporales trazados con intención</h3>
+              <p>Aquí reuniremos diseños, motivos y detalles del proceso para ayudarte a encontrar inspiración.</p>
+              <button class="gallery-consult" type="button" data-service="Tatuajes con Henna">Consultar por WhatsApp</button>
+            </div>
+            <div class="gallery-grid" data-supabase-gallery="henna" aria-label="Imágenes de Tatuajes con Henna">
+              <div class="gallery-slot gallery-slot--large"><span aria-hidden="true">❋</span><small>Próximamente</small></div>
+              <div class="gallery-slot"><span aria-hidden="true">◌</span><small>Próximamente</small></div>
+              <div class="gallery-slot"><span aria-hidden="true">✦</span><small>Próximamente</small></div>
+            </div>
+          </article>
+
+          <article class="gallery-panel" id="panel-bisuteria" role="tabpanel" aria-labelledby="tab-bisuteria" data-gallery-panel="bisuteria" hidden>
+            <div class="gallery-panel__copy">
+              <p class="gallery-panel__kicker">Bisutería</p>
+              <h3>Pequeños detalles para llevar contigo</h3>
+              <p>Aquí mostraremos piezas, combinaciones y acabados disponibles para elegir o regalar.</p>
+              <button class="gallery-consult" type="button" data-service="Bisutería">Consultar por WhatsApp</button>
+            </div>
+            <div class="gallery-grid" data-supabase-gallery="bisuteria" aria-label="Imágenes de Bisutería">
+              <div class="gallery-slot gallery-slot--large"><span aria-hidden="true">◇</span><small>Próximamente</small></div>
+              <div class="gallery-slot"><span aria-hidden="true">☼</span><small>Próximamente</small></div>
+              <div class="gallery-slot"><span aria-hidden="true">◈</span><small>Próximamente</small></div>
+            </div>
+          </article>
+
+          <article class="gallery-panel" id="panel-esotericos" role="tabpanel" aria-labelledby="tab-esotericos" data-gallery-panel="esotericos" hidden>
+            <div class="gallery-panel__copy">
+              <p class="gallery-panel__kicker">Productos Esotéricos</p>
+              <h3>Objetos para tus espacios y rituales</h3>
+              <p>Aquí encontrarás imágenes de los productos disponibles y sus detalles más especiales.</p>
+              <button class="gallery-consult" type="button" data-service="Productos Esotéricos">Consultar por WhatsApp</button>
+            </div>
+            <div class="gallery-grid" data-supabase-gallery="esotericos" aria-label="Imágenes de Productos Esotéricos">
+              <div class="gallery-slot gallery-slot--large"><span aria-hidden="true">☾</span><small>Próximamente</small></div>
+              <div class="gallery-slot"><span aria-hidden="true">✦</span><small>Próximamente</small></div>
+              <div class="gallery-slot"><span aria-hidden="true">△</span><small>Próximamente</small></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="essence" id="esencia" aria-labelledby="essence-title">
+        <div class="essence__art reveal" role="img" aria-label="Ilustración mística de un sauce llorón, una vela y objetos esotéricos">
+          <div class="essence__moon" aria-hidden="true">☾</div>
+        </div>
+
+        <div class="essence__copy reveal">
+          <p class="eyebrow">Bajo las ramas del sauce</p>
+          <h2 id="essence-title">Un lugar donde lo cotidiano se encuentra con lo simbólico</h2>
+          <p class="essence__lead">
+            Como un árbol que escucha el viento, este espacio nace para acompañar momentos de
+            búsqueda, expresión personal y conexión con aquello que tiene significado para ti.
+          </p>
+
+          <div class="essence__details">
+            <div>
+              <span aria-hidden="true">✦</span>
+              <p><strong>Elige</strong> el servicio que despierta tu curiosidad.</p>
+            </div>
+            <div>
+              <span aria-hidden="true">☾</span>
+              <p><strong>Escríbenos</strong> por cualquiera de nuestros números.</p>
+            </div>
+            <div>
+              <span aria-hidden="true">❋</span>
+              <p><strong>Consulta</strong> disponibilidad, precio y forma de reserva.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contacto" aria-labelledby="contact-title">
+        <div class="contact__stars" aria-hidden="true">✦ &nbsp; · &nbsp; ☾ &nbsp; · &nbsp; ✦</div>
+        <div class="contact__panel reveal">
+          <p class="eyebrow">Tu consulta empieza aquí</p>
+          <h2 id="contact-title">¿Qué estás buscando?</h2>
+          <p class="contact__intro">
+            Selecciona una opción. Al tocar uno de los números se abrirá WhatsApp con un mensaje
+            listo para enviar.
+          </p>
+
+          <span class="picker-label" id="service-picker-label">Quiero consultar por</span>
+          <div class="service-picker" data-service-picker>
+            <button class="service-picker__trigger" id="service-picker-trigger" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="service-picker-label service-picker-value">
+              <span id="service-picker-value">Información general</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" /></svg>
+            </button>
+            <div class="service-picker__menu" id="service-picker-menu" role="listbox" aria-labelledby="service-picker-label" hidden>
+              <button class="service-picker__option is-selected" type="button" role="option" aria-selected="true" data-value="Información general">Información general</button>
+              <button class="service-picker__option" type="button" role="option" aria-selected="false" data-value="Lecturas de Tarot">Lecturas de Tarot</button>
+              <button class="service-picker__option" type="button" role="option" aria-selected="false" data-value="Tatuajes con Henna">Tatuajes con Henna</button>
+              <button class="service-picker__option" type="button" role="option" aria-selected="false" data-value="Bisutería">Bisutería</button>
+              <button class="service-picker__option" type="button" role="option" aria-selected="false" data-value="Productos Esotéricos">Productos Esotéricos</button>
+            </div>
+            <select class="visually-hidden" id="service-select" name="service" tabindex="-1" aria-hidden="true">
+              <option value="Información general">Información general</option>
+              <option value="Lecturas de Tarot">Lecturas de Tarot</option>
+              <option value="Tatuajes con Henna">Tatuajes con Henna</option>
+              <option value="Bisutería">Bisutería</option>
+              <option value="Productos Esotéricos">Productos Esotéricos</option>
+            </select>
+          </div>
+
+          <div class="contact__numbers" aria-label="Números de contacto">
+            <a class="whatsapp-button" id="whatsapp-1" href="https://wa.me/59167599789" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M27.2 4.8A15.5 15.5 0 0 0 2.8 23.5L.7 31.3l8-2.1A15.5 15.5 0 0 0 27.2 4.8Zm-11 23.3a12.4 12.4 0 0 1-6.3-1.7l-.5-.3-4.7 1.2L6 22.8l-.3-.5a12.4 12.4 0 1 1 10.5 5.8Zm6.8-9.3c-.4-.2-2.2-1.1-2.6-1.2-.3-.1-.6-.2-.8.2-.2.4-1 1.2-1.2 1.5-.2.3-.4.3-.8.1-2.2-1.1-3.6-2-5.1-4.5-.4-.7.4-.7 1.1-2.2.1-.3 0-.6-.1-.8-.1-.2-.8-2-1.2-2.7-.3-.8-.7-.7-.9-.7h-.8c-.3 0-.8.1-1.2.6-.4.4-1.6 1.6-1.6 4s1.7 4.6 2 4.9c.2.3 3.5 5.3 8.4 7.4 3.1 1.3 4.3 1.4 5.8 1.2.9-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.2-.4-.3-.8-.5Z" />
+              </svg>
+              <span><small>WhatsApp</small>67599789</span>
+            </a>
+
+            <a class="whatsapp-button" id="whatsapp-2" href="https://wa.me/59171431153" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M27.2 4.8A15.5 15.5 0 0 0 2.8 23.5L.7 31.3l8-2.1A15.5 15.5 0 0 0 27.2 4.8Zm-11 23.3a12.4 12.4 0 0 1-6.3-1.7l-.5-.3-4.7 1.2L6 22.8l-.3-.5a12.4 12.4 0 1 1 10.5 5.8Zm6.8-9.3c-.4-.2-2.2-1.1-2.6-1.2-.3-.1-.6-.2-.8.2-.2.4-1 1.2-1.2 1.5-.2.3-.4.3-.8.1-2.2-1.1-3.6-2-5.1-4.5-.4-.7.4-.7 1.1-2.2.1-.3 0-.6-.1-.8-.1-.2-.8-2-1.2-2.7-.3-.8-.7-.7-.9-.7h-.8c-.3 0-.8.1-1.2.6-.4.4-1.6 1.6-1.6 4s1.7 4.6 2 4.9c.2.3 3.5 5.3 8.4 7.4 3.1 1.3 4.3 1.4 5.8 1.2.9-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.2-.4-.3-.8-.5Z" />
+              </svg>
+              <span><small>WhatsApp</small>71431153</span>
+            </a>
+          </div>
+
+          <p class="contact__note">La consulta se realiza directamente con Susurros del Sauce Llorón.</p>
+          <noscript>
+            <p>Activa JavaScript para añadir automáticamente el servicio elegido al mensaje.</p>
+          </noscript>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__brand">
+        <span aria-hidden="true">☾</span>
+        <p><strong>Susurros del Sauce Llorón</strong><small>Tarot · Henna · Bisutería · Esoterismo</small></p>
+      </div>
+      <p>© <span id="current-year">2026</span> · Todos los derechos reservados</p>
+      <div class="site-footer__links">
+        <a href="admin.html">Administración</a>
+        <a href="#inicio">Volver al inicio</a>
+      </div>
+    </footer>
+  </body>
+</html>
